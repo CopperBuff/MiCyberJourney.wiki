@@ -10,6 +10,8 @@ you can scroll down on the pfsense download page to verifiy the correct VGA Cons
 
 2. There are a variety of tools you can use to get pfsense on your USB drive. [balenaEtcher](https://etcher.balena.io/) is one of them and is easy to use. You can follow the link provided [OS Guide](https://docs.netgate.com/reference/create-flash-media.html?_gl=1*fo0lh1*_ga*MTQ4NTI0MjQwOS4xNzAzNjMxNzk1*_ga_TM99KBGXCB*MTcwNDE3NjM5NC4yLjEuMTcwNDE3NjM5Ny41Ny4wLjA.) as it has guides for using etcher on different OS systems.
 
+You can also follow [this Youtube Video](https://www.youtube.com/watch?v=JPMu35Elh_M&t=309s) for the process.
+
 
 
 
